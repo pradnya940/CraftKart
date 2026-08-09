@@ -1,362 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-TCXBZK64');</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+i:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TCXBZK64');</script>
 <!-- End Google Tag Manager -->
-<meta name="keywords" content="handmade products, crafts, online shopping, artisan products, gifts">
-
-<meta name="robots" content="index, follow">
-
-<meta property="og:title" content="CraftKart - Handmade Products Store">
-
-<meta property="og:description" content="Shop unique handmade and artisan products online.">
-
-<meta property="og:type" content="website">
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>CraftKart | Products</title>
-
-<meta name="author" content="Pradnya Borude">
-
-<meta name="description" content="CraftKart Handmade Products Store">
-
+<title>CraftKart | Handmade Products</title>
+<meta name="description" content="Shop handmade candles, paintings, mugs, gifts and home decor at CraftKart.">
+<meta name="keywords" content="handmade products, handmade gifts, candles, paintings, crafts, CraftKart">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="CraftKart - Handmade Products Store">
+<meta property="og:description" content="Shop unique handmade and artisan products online.">
+<meta property="og:type" content="website">
 <link rel="stylesheet" href="css/style.css">
-
+<script src="js/analytics.js"></script>
 </head>
-
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TCXBZK64"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-<header>
-
-<div class="logo">
-
-<h1>CraftKart</h1>
-
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TCXBZK64" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header><div class="logo"><h1>CraftKart</h1></div><nav><ul>
+<li><a href="index.html">Home</a></li><li><a href="products.html" class="active">Products</a></li><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="cart.html">Cart</a></li>
+</ul></nav></header>
+<section class="featured"><h2>Our Handmade Products</h2><p style="text-align:center;">Find unique handmade products for your home and loved ones.</p>
+<input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()" style="width:100%;max-width:450px;padding:12px;margin:20px auto;display:block;">
+<div class="filter-buttons" style="text-align:center;margin-bottom:30px;">
+<button onclick="filterCategory('All')" data-category-filter="All" class="btn filter-btn">All</button>
+<button onclick="filterCategory('Candles')" data-category-filter="Candles" class="btn filter-btn">Candles</button>
+<button onclick="filterCategory('Mugs')" data-category-filter="Mugs" class="btn filter-btn">Mugs</button>
+<button onclick="filterCategory('Paintings')" data-category-filter="Paintings" class="btn filter-btn">Paintings</button>
+<button onclick="filterCategory('Gift Items')" data-category-filter="Gift Items" class="btn filter-btn">Gift Items</button>
+<button onclick="filterCategory('Home Decor')" data-category-filter="Home Decor" class="btn filter-btn">Home Decor</button>
+</div><div class="product-container"><div class="product-card" data-category="Candles"><img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=500" alt="Luxury Candle handmade product" loading="lazy"><h3>Luxury Candle</h3><p>₹299</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(1)">Add to Cart</button></div>
+<div class="product-card" data-category="Mugs"><img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=500" alt="Coffee Mug handmade product" loading="lazy"><h3>Coffee Mug</h3><p>₹399</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(2)">Add to Cart</button></div>
+<div class="product-card" data-category="Paintings"><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=500" alt="Wall Painting handmade product" loading="lazy"><h3>Wall Painting</h3><p>₹999</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(3)">Add to Cart</button></div>
+<div class="product-card" data-category="Gift Items"><img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=500" alt="Gift Box handmade product" loading="lazy"><h3>Gift Box</h3><p>₹799</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(4)">Add to Cart</button></div>
+<div class="product-card" data-category="Candles"><img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=500" alt="Vanilla Candle handmade product" loading="lazy"><h3>Vanilla Candle</h3><p>₹349</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(5)">Add to Cart</button></div>
+<div class="product-card" data-category="Mugs"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="Travel Mug handmade product" loading="lazy"><h3>Travel Mug</h3><p>₹499</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(6)">Add to Cart</button></div>
+<div class="product-card" data-category="Gift Items"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500" alt="Gift Hamper handmade product" loading="lazy"><h3>Gift Hamper</h3><p>₹899</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(7)">Add to Cart</button></div>
+<div class="product-card" data-category="Paintings"><img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=500" alt="Canvas Art handmade product" loading="lazy"><h3>Canvas Art</h3><p>₹1199</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(8)">Add to Cart</button></div>
+<div class="product-card" data-category="Candles"><img src="https://images.unsplash.com/photo-1602874801006-1d2b62b8c0f5?w=500" alt="Rose Candle handmade product" loading="lazy"><h3>Rose Candle</h3><p>₹399</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(9)">Add to Cart</button></div>
+<div class="product-card" data-category="Mugs"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Tea Mug handmade product" loading="lazy"><h3>Tea Mug</h3><p>₹299</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(10)">Add to Cart</button></div>
+<div class="product-card" data-category="Paintings"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Nature Painting handmade product" loading="lazy"><h3>Nature Painting</h3><p>₹1499</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(11)">Add to Cart</button></div>
+<div class="product-card" data-category="Gift Items"><img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=500" alt="Greeting Card Set handmade product" loading="lazy"><h3>Greeting Card Set</h3><p>₹249</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(12)">Add to Cart</button></div>
+<div class="product-card" data-category="Home Decor"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500" alt="Wooden Decor handmade product" loading="lazy"><h3>Wooden Decor</h3><p>₹999</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(13)">Add to Cart</button></div>
+<div class="product-card" data-category="Candles"><img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=500" alt="Lavender Candle handmade product" loading="lazy"><h3>Lavender Candle</h3><p>₹449</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(14)">Add to Cart</button></div>
+<div class="product-card" data-category="Gift Items"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500" alt="Gift Basket handmade product" loading="lazy"><h3>Gift Basket</h3><p>₹1299</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(15)">Add to Cart</button></div>
+<div class="product-card" data-category="Paintings"><img src="https://images.unsplash.com/photo-1578301978018-3005759f48f7?w=500" alt="Abstract Art handmade product" loading="lazy"><h3>Abstract Art</h3><p>₹1799</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(16)">Add to Cart</button></div>
+<div class="product-card" data-category="Mugs"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=500" alt="Printed Mug handmade product" loading="lazy"><h3>Printed Mug</h3><p>₹349</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(17)">Add to Cart</button></div>
+<div class="product-card" data-category="Candles"><img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=500" alt="Aroma Candle handmade product" loading="lazy"><h3>Aroma Candle</h3><p>₹499</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(18)">Add to Cart</button></div>
+<div class="product-card" data-category="Gift Items"><img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=500" alt="Festival Gift Box handmade product" loading="lazy"><h3>Festival Gift Box</h3><p>₹1599</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(19)">Add to Cart</button></div>
+<div class="product-card" data-category="Home Decor"><img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=500" alt="Table Decor handmade product" loading="lazy"><h3>Table Decor</h3><p>₹899</p><p>⭐⭐⭐⭐⭐</p><button onclick="addToCart(20)">Add to Cart</button></div>
+</div></section>
+<footer><div class="footer-container"><div><h3>CraftKart</h3><p>Premium Handmade Products Store</p></div><div><h3>Quick Links</h3><p><a href="index.html">Home</a></p><p><a href="blog.html">Blog</a></p><p><a href="gallery.html">Gallery</a></p><p><a href="contact.html">Contact</a></p></div><div><h3>Contact</h3><p>support@craftkart.com</p><p>+91 98765 43210</p></div></div><div>
+<h3>Project Contributor</h3>
+<p><strong>Harsh Jaiswal</strong></p>
+<p><a href="https://github.com/Harshjaiswal-hub" target="_blank" rel="noopener">GitHub: Harshjaiswal-hub</a></p>
+<p><a href="mailto:jaiswalbittu462@gmail.com">jaiswalbittu462@gmail.com</a></p>
+</div>
 </div>
 
-<nav>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="products.html" class="active">Products</a></li>
-
-<li><a href="about.html">About</a></li>
-
-<li><a href="contact.html">Contact</a></li>
-
-<li><a href="cart.html">Cart</a></li>
-
-<li><a href="checkout.html">Checkout</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<section class="featured">
-
-<h2>Our Products</h2>
-
-<input
-type="text"
-id="searchInput"
-placeholder="Search Products..."
-onkeyup="searchProducts()"
-style="width:100%;max-width:450px;padding:12px;margin:20px auto;display:block;">
-
-<div style="text-align:center;margin-bottom:30px;">
-
-<button onclick="filterCategory('All')" class="btn">All</button>
-
-<button onclick="filterCategory('Candles')" class="btn">Candles</button>
-
-<button onclick="filterCategory('Mugs')" class="btn">Mugs</button>
-
-<button onclick="filterCategory('Paintings')" class="btn">Paintings</button>
-
-<button onclick="filterCategory('Gift Items')" class="btn">Gift Items</button>
-
-</div>
-
-<div class="product-container">
-
-<div class="product-card" data-category="Candles">
-<img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=400">
-<h3>Luxury Candle</h3>
-<p>₹299</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(1)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Mugs">
-<img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=400">
-<h3>Coffee Mug</h3>
-<p>₹399</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(2)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Paintings">
-<img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=400">
-<h3>Wall Painting</h3>
-<p>₹999</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(3)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Gift Items">
-<img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400">
-<h3>Gift Box</h3>
-<p>₹799</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(4)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Candles">
-<img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0ff?w=400">
-<h3>Vanilla Candle</h3>
-<p>₹349</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(5)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Mugs">
-<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400">
-<h3>Travel Mug</h3>
-<p>₹499</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(6)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Gift Items">
-<img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400">
-<h3>Gift Hamper</h3>
-<p>₹899</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(7)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Paintings">
-<img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400">
-<h3>Canvas Art</h3>
-<p>₹1199</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(8)">Add to Cart</button>
-</div>
-
-</div>
-
-</section>
-<div class="product-card" data-category="Candles">
-<img src="https://images.unsplash.com/photo-1602874801006-1d2b62b8c0f5?w=400">
-<h3>Rose Candle</h3>
-<p>₹399</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(9)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Mugs">
-<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400">
-<h3>Tea Mug</h3>
-<p>₹299</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(10)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Paintings">
-<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400">
-<h3>Nature Painting</h3>
-<p>₹1499</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(11)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Gift Items">
-<img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=400">
-<h3>Greeting Card Set</h3>
-<p>₹249</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(12)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Home Decor">
-<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400">
-<h3>Wooden Decor</h3>
-<p>₹999</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(13)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Candles">
-<img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=400">
-<h3>Lavender Candle</h3>
-<p>₹449</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(14)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Gift Items">
-<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400">
-<h3>Gift Basket</h3>
-<p>₹1299</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(15)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Paintings">
-<img src="https://images.unsplash.com/photo-1578301978018-3005759f48f7?w=400">
-<h3>Abstract Art</h3>
-<p>₹1799</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(16)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Mugs">
-<img src="https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?w=400">
-<h3>Printed Mug</h3>
-<p>₹349</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(17)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Candles">
-<img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0ff?w=400">
-<h3>Aroma Candle</h3>
-<p>₹499</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(18)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Gift Items">
-<img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400">
-<h3>Festival Gift Box</h3>
-<p>₹1599</p>
-<p>⭐⭐⭐⭐⭐</p>
-<button onclick="addToCart(19)">Add to Cart</button>
-</div>
-
-<div class="product-card" data-category="Home Decor">
-<img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=400">
-<h3>Table Decor</h3>
-<p>₹899</p>
-<p>⭐⭐⭐⭐</p>
-<button onclick="addToCart(20)">Add to Cart</button>
-</div>
-
-</div>
-
-</section>
-<!-- ===========================
-     Developer Section
-=========================== -->
-
-<section class="developer">
-
-<h2>Website Developer</h2>
-
-<p><strong>Pradnya Borude</strong></p>
-
-<p>B.Tech Computer Science Engineering (AI & Analytics)</p>
-
-<p>MIT ADT University</p>
-
-<p>Email: psborude101@gmail.com</p>
-
-<p>
-CraftKart is an educational e-commerce project developed
-using HTML, CSS and JavaScript. This project demonstrates
-responsive web design, shopping cart functionality,
-SEO-ready pages and Google Analytics integration.
-</p>
-
-</section>
-
-<!-- ===========================
-        Footer
-=========================== -->
-
-<footer>
-
-<div class="footer-container">
-
-<div>
-
-<h3>CraftKart</h3>
-
-<p>
-
-Premium Handmade Products Store
-
-</p>
-
-</div>
-
-<div>
-
-<h3>Quick Links</h3>
-
-<p><a href="index.html">Home</a></p>
-
-<p><a href="products.html">Products</a></p>
-
-<p><a href="about.html">About</a></p>
-
-<p><a href="contact.html">Contact</a></p>
-
-</div>
-
-<div>
-
-<h3>Developer</h3>
-
-<p><strong>Pradnya Borude</strong></p>
-
-<p>Email:</p>
-
-<p>psborude101@gmail.com</p>
-
-</div>
-
-</div>
-
-<p class="copyright">
-
-© 2026 CraftKart
-
-Designed & Developed by
-
-<strong>Pradnya Borude</strong>
-
-</p>
-
-</footer>
-
+<p class="copyright">© 2026 CraftKart. All Rights Reserved. | Project Contributor: Harsh Jaiswal</p></footer>
 <script src="js/script.js"></script>
-
 </body>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WNYY04R77Q"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-WNYY04R77Q');
-</script>
-
 </html>
