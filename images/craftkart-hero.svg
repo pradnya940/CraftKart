@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff3eb"/><stop offset="1" stop-color="#ffd8c5"/>
+  </linearGradient>
+  <linearGradient id="candle" x1="0" x2="1"><stop offset="0" stop-color="#ff9a6c"/><stop offset="1" stop-color="#ff6b35"/></linearGradient>
+</defs>
+<rect width="900" height="600" rx="35" fill="url(#bg)"/>
+<circle cx="690" cy="130" r="85" fill="#ffffff" opacity=".55"/>
+<circle cx="160" cy="470" r="110" fill="#ffffff" opacity=".45"/>
+<rect x="170" y="220" width="190" height="220" rx="22" fill="#fff" stroke="#ff6b35" stroke-width="7"/>
+<ellipse cx="265" cy="220" rx="95" ry="20" fill="#f2c7b5"/>
+<path d="M265 195 C245 165 270 145 265 115 C300 150 300 175 278 197 Z" fill="#ffb000"/>
+<rect x="420" y="275" width="250" height="150" rx="18" fill="#fff" stroke="#c47b55" stroke-width="8"/>
+<path d="M670 310 h38 q28 0 28 35 q0 35-28 35 h-38" fill="none" stroke="#c47b55" stroke-width="12"/>
+<text x="545" y="360" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#ff6b35">CraftKart</text>
+<text x="450" y="505" font-family="Arial" font-size="27" font-weight="600" fill="#6a4638">Handmade with love</text>
+</svg>

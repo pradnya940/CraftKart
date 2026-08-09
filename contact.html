@@ -27,6 +27,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="author" content="CraftKart Team">
 
 <link rel="stylesheet" href="css/style.css">
+<script src="js/analytics.js"></script>
 
 </head>
 
@@ -43,14 +44,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav>
 <ul>
-
 <li><a href="index.html">Home</a></li>
 <li><a href="products.html">Products</a></li>
 <li><a href="about.html">About</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="gallery.html">Gallery</a></li>
 <li><a href="contact.html" class="active">Contact</a></li>
 <li><a href="cart.html">Cart</a></li>
-<li><a href="checkout.html">Checkout</a></li>
-
 </ul>
 </nav>
 
@@ -60,6 +60,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="featured">
 
 <h2 style="text-align:center;">Contact Us</h2>
+<p style="text-align:center;max-width:700px;margin:0 auto;">Have a product question or want help choosing a handmade gift? Send us a message and our team will get back to you.</p>
 
 <p style="text-align:center;">
 Have questions? We would love to hear from you.
@@ -103,6 +104,7 @@ India
 
 <input 
 type="text"
+id="contactName"
 placeholder="Your Name"
 class="input-field"
 required>
@@ -113,6 +115,7 @@ required>
 
 <input
 type="email"
+id="contactEmail"
 placeholder="Your Email"
 class="input-field"
 required>
@@ -123,6 +126,7 @@ required>
 
 <input
 type="tel"
+id="contactPhone"
 placeholder="Phone Number"
 class="input-field">
 
@@ -131,6 +135,7 @@ class="input-field">
 
 
 <textarea
+id="contactMessage"
 placeholder="Your Message"
 class="input-field"
 rows="5"
@@ -180,9 +185,17 @@ Send Message
 </div>
 
 
+<div>
+<h3>Project Contributor</h3>
+<p><strong>Harsh Jaiswal</strong></p>
+<p><a href="https://github.com/Harshjaiswal-hub" target="_blank" rel="noopener">GitHub: Harshjaiswal-hub</a></p>
+<p><a href="mailto:jaiswalbittu462@gmail.com">jaiswalbittu462@gmail.com</a></p>
+</div>
+</div>
+
 <p class="copyright">
 
-© 2026 CraftKart. All Rights Reserved.
+© 2026 CraftKart. All Rights Reserved. | Project Contributor: Harsh Jaiswal
 
 </p>
 
@@ -207,14 +220,6 @@ this.reset();
 
 
 </body>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WNYY04R77Q"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-WNYY04R77Q');
-</script>
 
 </html>
