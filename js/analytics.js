@@ -2,7 +2,7 @@
 (function () {
   var script = document.createElement('script');
   script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-0585VNYT8Y';
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-XD5162B981';
   document.head.appendChild(script);
 })();
 
@@ -11,7 +11,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
 
 gtag('js', new Date());
-gtag('config', 'G-0585VNYT8Y', {
+gtag('config', 'G-XD5162B981', {
   page_title: document.title,
   page_location: window.location.href
 });
